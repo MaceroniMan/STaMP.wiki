@@ -1,3 +1,12 @@
+# Install
+
+To install/update STaMP, download the .zip file and extract it. Make sure python and pip are both installed.
+
+ - Open a terminal
+ - Navigate to the folder with the extracted zip
+ - Then run `python(3) install.py`
+ - Delete all extra files
+
 # Command Line Interface
 
 The STaMP command line interface allows the user to supply special arguments to the STaMP interpreter.
